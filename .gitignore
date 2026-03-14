@@ -1,0 +1,10 @@
+data/
+training/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.zip
+*.tif
+*.tiff
+*.json

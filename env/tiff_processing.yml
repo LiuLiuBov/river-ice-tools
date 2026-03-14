@@ -1,0 +1,19 @@
+name: tiff_processing
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - gdal
+  - rasterio
+  - geopandas
+  - fiona
+  - shapely
+  - pyproj
+  - matplotlib
+  - pillow
+  - scikit-image
+  - pip
+  - pip:
+    - opencv-python

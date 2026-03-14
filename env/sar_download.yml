@@ -1,0 +1,16 @@
+name: sar_download
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - geopandas
+  - fiona
+  - shapely
+  - pyproj
+  - gdal
+  - requests
+  - tqdm
+  - pip
+  - pip:
+    - asf_search

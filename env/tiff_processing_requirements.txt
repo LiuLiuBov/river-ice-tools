@@ -1,0 +1,17 @@
+# Requirements for TIFF file processing
+# Install with: pip install -r tiff_processing_requirements.txt
+
+numpy>=1.21.0
+gdal>=3.0.0
+rasterio>=1.2.0
+geopandas>=0.10.0
+fiona>=1.8.0
+shapely>=1.8.0
+pyproj>=3.0.0
+matplotlib>=3.3.0
+seaborn>=0.11.0
+Pillow>=8.0.0
+scikit-image>=0.18.0
+opencv-python>=4.5.0
+scipy>=1.7.0
+pandas>=1.3.0
